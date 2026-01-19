@@ -1,0 +1,13 @@
+{
+    "NEXT_PUBLIC_API_BASEPATH_URL": "https://app.xectec.in/Mail/WatcherAPI/",
+    "NEXT_PUBLIC_API_2_BASEPATH_URL": "https://app.xectec.in/DMS/Client360/",
+    "NEXT_PUBLIC_API_3_BASEPATH_URL": "https://app.xectec.in/DFXDMSLite/DFXApi_demo/",
+    "GET_ALL_EMAILS_END_POINT": "Email/All",
+    "SEARCH_EMAIL_USERS_END_POINT": "User/Users?filter=",
+    "GET_USERS_FOLDER_END_POINT": "User/UserFolders?email=",
+    "SAVE_EMAIL_CONFIG_END_POINT": "Email/Email/Save",
+    "DETELE_EMAIL_CONFIG_END_POINT": "Email/DeleteSetup?id=",
+    "GET_CLIENTS_LIST_END_POINT": "Search/DynamicField/ClientList",
+    "GET_CLIENTS_FOLDER_END_POINT": "/Search/GetFullClientFolder",
+    "GET_USER_END_POINT": "App/User"
+}
